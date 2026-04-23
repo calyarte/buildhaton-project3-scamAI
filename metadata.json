@@ -1,0 +1,8 @@
+{
+  "name": "Scam AI",
+  "description": "Détecteur d'arnaques intelligent analysant textes et extraits audio pour protéger contre les deepfakes et l'ingénierie sociale.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
